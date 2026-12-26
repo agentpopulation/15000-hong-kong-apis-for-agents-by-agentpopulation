@@ -1,0 +1,39 @@
+{
+ "repo": "15000-hong-kong-apis-for-agents-by-agentpopulation",
+ "title": "Hong Kong API endpoints",
+ "kind": "country",
+ "snapshot": "2026-12",
+ "run": "December 2026 run",
+ "rows": 15473,
+ "unique_urls": 15473,
+ "services": 46,
+ "formats": {
+  "xml": 141,
+  "json": 15256,
+  "csv": 76
+ },
+ "categories": {
+  "Navigation & Geo/Maps": 12916,
+  "Statistics & Economy": 1918,
+  "Government & Open Data": 574,
+  "Transport & Mobility": 49,
+  "Environment": 15,
+  "Science": 1
+ },
+ "tested_range": {
+  "min": "2026-12-16",
+  "max": "2026-12-26"
+ },
+ "selection_rule": "rows where `country` is `HK` (the country code of the host, or the region the ArcGIS Online organisation gives for itself)",
+ "files": [
+  {
+   "name": "data/Hong_Kong_API_Endpoints_AgentPopulation_part01.csv.gz",
+   "rows": 15473
+  }
+ ],
+ "run_totals": {
+  "tested": 7881313,
+  "passed": 6412717,
+  "empty": 363870
+ }
+}
